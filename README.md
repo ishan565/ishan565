@@ -39,6 +39,12 @@
 
 ## 🤝 Open Source Contributions
 
+[![JVM-MCP PR 368](https://img.shields.io/badge/JVM--MCP-PR%20%23368-8250df?logo=github&style=flat-square)](https://github.com/oscarbol09/jvm-mcp/pull/368)
+**HikariCP pool diagnostics.** Fixed a JMX lookup in JVM-MCP so it preserves the pool name when reading the maximum connection count.
+
+[![JVM-MCP PR 367](https://img.shields.io/badge/JVM--MCP-PR%20%23367-238636?logo=github&style=flat-square)](https://github.com/oscarbol09/jvm-mcp/pull/367)
+**Spring Boot Actuator.** Proposed a fix for health checks returning 404 when JVM-MCP adds a second `/actuator` to the configured URL. Added regression tests for URLs with and without a trailing slash.
+
 [![unslop-anything PR 308](https://img.shields.io/badge/unslop--anything-PR%20%23308-238636?logo=github&style=flat-square)](https://github.com/erkamyaman/unslop-anything/pull/308)
 Added a missing-alt check for PrimeNG images in Angular templates.
 
