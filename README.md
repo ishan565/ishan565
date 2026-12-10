@@ -31,13 +31,16 @@
 
 | Project | What you can explore |
 | :--- | :--- |
-| 🚦 **[Neuro-Fuzzy Traffic Controller](https://github.com/ishan565/neuro-fuzzy-traffic-controller)** | Watch a simulated four-way intersection adapt its green lights as traffic builds or an ambulance approaches. Compare a **28-rule fuzzy controller** with a **TensorFlow neural network** on the same scenarios. |
-| 🧭 **[TalentTrail](https://github.com/ishan565/TalentTRAIL)** | See how a résumé matches a job description, which skills are missing, and what contributed to the score. **LangGraph** coordinates the workflow behind a **FastAPI** backend. |
-| 🪐 **[DecisionAI](https://github.com/ishan565/DecisionAI-RAG-GenAI-)** | Explore how changing preferences can change a laptop recommendation. A **Spring Boot** backend retrieves relevant context and scores the options, while **React** shows the result. |
+| 🧭 **[TalentTrail](https://github.com/ishan565/TalentTRAIL)** | Upload a résumé to rank open roles, inspect the score breakdown, and spot missing skills. Nine **LangGraph** agents coordinate the workflow behind a **FastAPI** service. |
+| 🪐 **[DecisionAI](https://github.com/ishan565/DecisionAI-RAG-GenAI-)** | Change your laptop preferences in **React** and see which option ranks first. The **Spring Boot** engine retrieves relevant context with cosine similarity, then scores each option against your criteria. |
+| 🚦 **[Neuro-Fuzzy Traffic Controller](https://github.com/ishan565/neuro-fuzzy-traffic-controller)** | Compare the green-light timings from a **28-rule fuzzy controller** and a **TensorFlow** neural network. The four-way intersection simulator shows how signals adapt to congestion and give an approaching ambulance priority. |
 
 ---
 
 ## 🤝 Open Source Contributions
+
+[![ML Failure Lab PR 80](https://img.shields.io/badge/ML%20Failure%20Lab-PR%20%2380-8250df?logo=github&style=flat-square)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/80)
+**macOS CI coverage.** Added macOS to the GitHub Actions matrix, bringing coverage to 12 jobs across three operating systems and Python 3.11–3.14. Verified all 327 tests locally on an M1 MacBook Air.
 
 [![JVM-MCP PR 368](https://img.shields.io/badge/JVM--MCP-PR%20%23368-8250df?logo=github&style=flat-square)](https://github.com/oscarbol09/jvm-mcp/pull/368)
 **HikariCP pool diagnostics.** Fixed a JMX lookup in JVM-MCP so it preserves the pool name when reading the maximum connection count.
