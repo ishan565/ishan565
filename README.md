@@ -32,12 +32,24 @@
 | Project | What you can explore |
 | :--- | :--- |
 | 🧭 **[TalentTrail](https://github.com/ishan565/TalentTRAIL)** | Upload a résumé to rank open roles, inspect the score breakdown, and spot missing skills. Nine **LangGraph** agents coordinate the workflow behind a **FastAPI** service. |
+| 🖐️ **[AirPoint](https://github.com/ishan565/AirPoint)** | PEC CSE major project that uses an ordinary webcam for hands-free cursor control, with configurable gestures, dwell clicking and tremor filtering. |
 | 🪐 **[DecisionAI](https://github.com/ishan565/DecisionAI-RAG-GenAI-)** | Change your laptop preferences in **React** and see which option ranks first. The **Spring Boot** engine retrieves relevant context with cosine similarity, then scores each option against your criteria. |
 | 🚦 **[Neuro-Fuzzy Traffic Controller](https://github.com/ishan565/neuro-fuzzy-traffic-controller)** | Compare the green-light timings from a **28-rule fuzzy controller** and a **TensorFlow** neural network. The four-way intersection simulator shows how signals adapt to congestion and give an approaching ambulance priority. |
 
 ---
 
 ## 🤝 Open Source Contributions
+
+### Open pull requests
+
+| Pull request | Contribution |
+| --- | --- |
+| [JSON-java #1106](https://github.com/stleary/JSON-java/pull/1106) | Accepts valid XML 1.0 references for C1 characters so JSON-java can read the references it writes. |
+| [TheAlgorithms/C-Plus-Plus #3317](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3317) | Keeps ternary search probes inside the requested interval and handles single-element ranges in both implementations. |
+| [JVM-MCP #543](https://github.com/oscarbol09/jvm-mcp/pull/543) | Makes Spring bean glob filters handle Unicode case folding consistently with Java’s regex engine. |
+| [ML Failure Lab #117](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/117) | Reports the CSV filename and row when a timestamp falls outside the supported range after conversion to UTC. |
+
+### Merged pull requests
 
 [![ML Failure Lab PR 80](https://img.shields.io/badge/ML%20Failure%20Lab-PR%20%2380-8250df?logo=github&style=flat-square)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/80)
 **macOS CI coverage.** Added macOS to the GitHub Actions matrix, bringing coverage to 12 jobs across three operating systems and Python 3.11–3.14. Verified all 327 tests locally on an M1 MacBook Air.
@@ -46,7 +58,7 @@
 **HikariCP pool diagnostics.** Fixed a JMX lookup in JVM-MCP so it preserves the pool name when reading the maximum connection count.
 
 [![JVM-MCP PR 367](https://img.shields.io/badge/JVM--MCP-PR%20%23367-238636?logo=github&style=flat-square)](https://github.com/oscarbol09/jvm-mcp/pull/367)
-**Spring Boot Actuator.** Proposed a fix for health checks returning 404 when JVM-MCP adds a second `/actuator` to the configured URL. Added regression tests for URLs with and without a trailing slash.
+**Spring Boot Actuator.** Fixed health checks returning 404 when JVM-MCP adds a second `/actuator` to the configured URL. Added regression tests for URLs with and without a trailing slash.
 
 [![unslop-anything PR 308](https://img.shields.io/badge/unslop--anything-PR%20%23308-238636?logo=github&style=flat-square)](https://github.com/erkamyaman/unslop-anything/pull/308)
 Added a missing-alt check for PrimeNG images in Angular templates.
@@ -111,6 +123,14 @@ Fixed the first tap on a Mines board when Flag mode is on, including after a res
 
 <a name="featured-work"></a>
 ## 🏆 Featured Projects
+
+### 🖐️ [AirPoint](https://github.com/ishan565/AirPoint)
+**CSE major project at Punjab Engineering College, Chandigarh**
+
+- Controls the cursor with hand gestures, with options for clicking, dragging, scrolling and dwell clicking.
+- Calibrates to the user’s comfortable range of motion and filters tremor from cursor movement.
+- Runs webcam tracking locally using Python and MediaPipe.
+- Team members include Ishan Gupta, Dakshmeet Singh, Madhuram Rathi and Bhuvi Kansal. Mentored by Mrs. Rupali.
 
 ### 🔬 [DermaScan-AI](https://github.com/ishan565/dermaScan)
 **AI-powered skin cancer detection system**
