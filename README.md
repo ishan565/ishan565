@@ -46,10 +46,12 @@
 | --- | --- |
 | [JSON-java #1106](https://github.com/stleary/JSON-java/pull/1106) | Accepts valid XML 1.0 references for C1 characters so JSON-java can read the references it writes. |
 | [TheAlgorithms/C-Plus-Plus #3317](https://github.com/TheAlgorithms/C-Plus-Plus/pull/3317) | Keeps ternary search probes inside the requested interval and handles single-element ranges in both implementations. |
-| [JVM-MCP #543](https://github.com/oscarbol09/jvm-mcp/pull/543) | Makes Spring bean glob filters handle Unicode case folding consistently with Java’s regex engine. |
 | [ML Failure Lab #117](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/117) | Reports the CSV filename and row when a timestamp falls outside the supported range after conversion to UTC. |
 
 ### Merged pull requests
+
+[![JVM-MCP PR 543](https://img.shields.io/badge/JVM--MCP-PR%20%23543-238636?logo=github&style=flat-square)](https://github.com/oscarbol09/jvm-mcp/pull/543)
+**Spring bean glob matching.** Aligned Unicode case folding with Java’s regex engine so Greek theta variants match consistently. Merged December 15, 2026.
 
 [![ML Failure Lab PR 80](https://img.shields.io/badge/ML%20Failure%20Lab-PR%20%2380-8250df?logo=github&style=flat-square)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/80)
 **macOS CI coverage.** Added macOS to the GitHub Actions matrix, bringing coverage to 12 jobs across three operating systems and Python 3.11–3.14. Verified all 327 tests locally on an M1 MacBook Air.
